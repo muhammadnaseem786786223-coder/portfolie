@@ -1,0 +1,157 @@
+.main{
+	width:1000px;
+	height:540px;
+	font-family:sans-serif;
+	background-color:red;
+	border:5px solid black;
+	margin:20px solid green;
+	margin:0px auto;
+	padding:20px;
+}
+.row1{
+	width:1000px;
+	height:100px;
+	background-color:yellow;
+	font-size:30px;
+	color:white;
+	text-align:center;
+	font-weight:bold;
+	font-style:italic;
+	text-decoration:underline;
+	text-transform:uppercase;	
+	word-spacing:25px;
+	letter-spacing:5px;
+	border:3px solid black;
+	
+}
+	
+.row2{
+	width:1000px;
+	height:40px;
+	background-color:pink;
+	border:3px solid black;
+}
+.row2c1{
+	width:196px;
+	height:36px;
+	float:left;
+	background-color:pink;
+	border:2px solid black;
+}
+	.row2c2{
+	width:196px;
+	height:36px;
+	float:left;
+	background-color:pink:
+	border:2px solid black;
+	}
+	.row2c3{
+	width:196px;
+	height:36px;
+	float:left;
+	background-color:pink;
+		border:2px solid black;
+
+	}
+	.row2c4{
+	width:196px;
+	height:36px;
+	float:left;
+	background-color:pink;
+		border:2px solid black;
+
+	}
+	.row2c5{
+	width:196px;
+	height:36px;
+	float:left;
+	background-color:pink;
+		border:2px solid black;
+
+	}
+	.row3{
+		width:1000px;
+		height:200px;
+		background-color:yellow;
+					border-bottom:2px solid black;
+
+	}
+	.row3left{
+		width:250px;
+		height:200px;
+		float:left;
+		background-color:blue;
+	}
+	.row3right{
+		width:745px;
+		height:200px;
+		float:left;
+		background-color:green;
+			border-left:5px solid black;
+
+	}
+	.row3leftr{
+		width:248px;
+		height:40px;
+		background-color-pink;
+
+	}
+	.row3leftr{
+		width:250px;
+		height:40px;
+		background-color-pink;
+	}
+	.row3leftr{
+		width:250px;
+		height:40px;
+		background-color-pink;
+	}
+	.row3leftr{
+		width:250px;
+		height:40px;
+		background-color-pink;
+	}
+	.row3leftr{
+		width:250px;
+		height:40px;
+		background-color-pink;
+	}
+	.row4{
+		width:1000px;
+		height:50px;
+		background-color:blue;
+		font-size:30px;
+		text-transform:uppercase;
+	}
+		.row5{
+		width:994px;
+		height:100px;
+		background-color:green;
+		border:3px solid black;
+	}
+	.row5c1{
+		width:324px;
+		height:94px;
+		float:left;
+		border:3px solid black;
+	}
+	.row5c2{
+		width:324px;
+		height:94px;
+		float:left;
+		border:3px solid black;
+	}
+	.row5c3{
+		width:325px;
+		height:94px;
+		float:left;
+		border:3px solid black;
+	}
+	.row6{
+		width:1000px;
+		height:40px;
+		word-spacing:25px;
+		text-align:center;
+		background-color:green;
+		
+	}

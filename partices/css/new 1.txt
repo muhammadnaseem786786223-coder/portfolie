@@ -1,0 +1,6 @@
+<div class="img"><font size="8" background color="red" face="Algerian"	><CENTER>TRAVELS TO GB</CENTER></font>
+	
+<video src="ZAQ.MP4" controls=" autoplay width="200px" height="50%"  ></video>
+<video src="123.MP4" controls=" autoplay width="200px" height="50%"></video>
+<video src="098.MP4" controls=" autoplay width="200px" height="50%"></video>
+</body><div class="continar">zaq</div>
